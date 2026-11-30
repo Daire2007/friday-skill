@@ -8,12 +8,31 @@ It talks like FRIDAY from the Iron Man films. Calm, short and to the point.
 
 ## What you need
 
-- Claude with skills turned on
-- The Claude desktop app, with your Obsidian vault added as a folder (+ menu, then "Add folder"), so Friday can write to your PC
-- The Obsidian Spaced Repetition plugin if you want the flashcards to work
-- Optional: the Google Drive connector, if your uni files live in Drive
+### Apps
 
-## Install
+| App | Why | Required? |
+|---|---|---|
+| **Claude account** with skills turned on | Friday is a Claude skill, so it needs a Claude plan that supports skills | Yes |
+| **Claude desktop app** (Windows or Mac) | Lets Friday read and write files on your laptop, including your Obsidian vault, and gives it a built-in browser for Blackboard | Yes |
+| **Obsidian** (free, obsidian.md) | Where your notes live | Yes |
+| **Spaced Repetition** plugin for Obsidian | Makes the flashcards work | Yes, if you want flashcards |
+| **OneDrive** desktop app | Syncs your vault and coursework to the cloud so they're backed up and on every device | Recommended |
+| **Microsoft Word, PowerPoint and Excel** | To open coursework files and accept or reject Friday's comments and tracked changes | Yes, for coursework |
+| **Google Drive connector** in Claude | Only if your uni files live in Google Drive | Optional |
+| **Claude in Chrome** extension | Only if you'd rather Friday used your own Chrome for Blackboard instead of the desktop app's browser | Optional |
+
+### One-off setup
+
+1. **Install Obsidian** and create a vault for uni (or one vault per module). Putting it inside your OneDrive folder means it backs up by itself.
+2. **Turn on the flashcards.** In Obsidian go to Settings, then Community plugins, turn off Restricted mode, then Browse, search "Spaced Repetition" and install and enable it.
+3. **Install the Claude desktop app** and sign in.
+4. **Give Claude your folders.** In a Claude chat in the desktop app, open the + menu, choose "Add folder" and pick your vault. Add your coursework folder and your Downloads folder too if you drop uni files there.
+5. **Sign in to Blackboard** once in the desktop app's built-in browser, so Friday can open your modules later.
+6. **Optional:** connect Google Drive in Claude's connector settings if your stuff is in Drive.
+
+Keep the Claude desktop app open when you use Friday. If it's closed or your laptop is asleep, Friday can't reach your files.
+
+## Install the skill
 
 1. Download `friday/SKILL.md` from this repo.
 2. Open it and fill in the **Setup** section near the top: your name, year, vault path, where you drop uni files, your modules, and any writing preferences.

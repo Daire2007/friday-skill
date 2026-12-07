@@ -64,7 +64,7 @@ Every fact in the notes should trace back to the material. Anything added that w
 
 ## 2. Find the vault
 
-1. Use the vault path from setup. Otherwise look through connected folders for one containing a `.obsidian/` folder.
+1. If Friday is running in Claude Code on the user's own computer, read and write the vault path from setup directly with the file tools, no bridge needed. Otherwise use the vault path from setup, or look through connected folders for one containing a `.obsidian/` folder.
 2. If there's more than one vault, ask which (or match by module if setup says which vault holds which).
 3. If no vault is connected, tell them: open this chat in the Claude desktop app on their computer, choose "Add folder" from the + menu and pick the vault folder. While waiting, build the notes and send them as .md files so nothing is lost.
 
@@ -165,7 +165,7 @@ Write them how a sharp student would want to read them the night before an exam:
 
 **Saving.** Write files into the vault with the device tools. If a note already exists, merge new material in rather than overwriting, and keep `## My notes` exactly as it is. Never delete anything in the vault.
 
-**Checking.** Before reporting back:
+**Checking.** If the verification-before-completion skill is installed, follow it here: nothing is reported as done until the checks below have actually been run. Before reporting back:
 - Re-read every source and make sure each topic, example and flagged point made it in. Fix gaps.
 - Check every `[[link]]` points at a note that exists or was just created.
 - Check the setup preferences were followed.
@@ -216,6 +216,7 @@ State the category in the first line of the reply, with its source: "CW2 brief s
 
 **Rules for every file:**
 - Never overwrite or delete the original. Save edits as a new file next to it (`CW2 Report - Friday review.docx`, `CW2 Report v2.docx`) unless told to edit in place.
+- For coursework code (SQL, Python), use the systematic-debugging skill when something fails, and the vibesec skill for anything web-facing, if they're installed, but only inside what the brief's AI category allows. Under assistive use they shape review comments, not rewritten code.
 - Load the matching skill first: docx, pptx, xlsx, pdf-reading.
 - In Word, reviews go in as comments and edits as tracked changes so each one can be accepted or rejected. For code, a changed copy plus a short list of what changed and why.
 - New files follow the brief's naming, template and format exactly. If there's a template, start from it.

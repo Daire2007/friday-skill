@@ -20,6 +20,8 @@ It talks like FRIDAY from the Iron Man films. Calm, short and to the point.
 | **Microsoft Word, PowerPoint and Excel** | To open coursework files and accept or reject Friday's comments and tracked changes | Yes, for coursework |
 | **Google Drive connector** in Claude | Only if your uni files live in Google Drive | Optional |
 | **Claude in Chrome** extension | Only if you'd rather Friday used your own Chrome for Blackboard instead of the desktop app's browser | Optional |
+| **Claude Code** | Lets Friday read and write your vault directly on your laptop, without the desktop app's folder bridge | Optional |
+| **verification-before-completion**, **systematic-debugging** and **vibesec** skills | Friday uses them, if installed, to check its work before reporting and to help with coursework code, always inside the brief's AI rules | Optional |
 
 ### One-off setup
 
